@@ -4,6 +4,7 @@ __pycache__/
 .pytest_cache/
 *.pyc
 logs/
+evaluation-records/
 .DS_Store
 data/models/
 web/node_modules/
